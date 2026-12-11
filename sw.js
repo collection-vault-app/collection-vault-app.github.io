@@ -1,12 +1,12 @@
 // Collection Vault offline shell: public, pinned files only. No inventory or tokens.
-const CACHE='collection-vault-public-shell-simple-0.1';
+const CACHE='collection-vault-public-shell-simple-0.2';
 const FILES={
   "encrypted.html": "2712321fd25efc9f47fc4802cc086505d3907677bc01f8d8941ae1ace9d6eea6",
   "manifest.webmanifest": "64673252d749169d5c2a63701205bce07c7085e0648a0d680f8731e5d39b5288",
   "icon-192.png": "f33bf3d14085ead0ef1a8e6b3c6b4599fb69b02cebd72c109ec0dcc193341901",
   "icon-512.png": "c42b56d0f59eb84b7012bd0d133494db5ea3e93bd0f20e596d12a17132f624d3",
-  "index.html": "50a47c82d7a4f1bed715ae233f325c5b8cdc3fec17624c3c3ba4eef66ef67ade",
-  "simple.html": "50a47c82d7a4f1bed715ae233f325c5b8cdc3fec17624c3c3ba4eef66ef67ade",
+  "index.html": "e8036cffc0e4f84bd6b4571f725a1d07c9fda9d293e88634623f9fc2b9b9e0f6",
+  "simple.html": "e8036cffc0e4f84bd6b4571f725a1d07c9fda9d293e88634623f9fc2b9b9e0f6",
   "game-reference.json": "595d84750af02ad5004ffb730005b57a5593d933af746d95c5098020bbeed14c",
   "barcode-reference.json": "0bc61f5eb5d258a9b3f13d7a80ee9a38318f99f49006cc492d5b4051d7815ffb",
   "ocr-worker-6.0.1.js": "5eb44db1ba30a922f095eeb77565ab991c571214bf537bf923ea76acddfbbb47",
